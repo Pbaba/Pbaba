@@ -1,5 +1,5 @@
-# 💫 About Me:
-Hey, I'm Preetam 👋<br>Third-year CS student (Shiv Nadar Institute of Eminence) building at the intersection of full-stack dev and cloud infrastructure. I like shipping things end-to-end rather than just prototyping — from AWS-backed infra to AI-integrated web apps.<br>Currently building:<br><br>🎒 BackPacker — an all-in-one AI travel planning platform (Groq AI, Skyscanner, Supabase, OpenStreetMap/Leaflet)<br>🏠 60haus — a reels-based housing market discovery platform<br>🎮 Telem — a live telemetry dashboard for Forza Horizon 6<br>🌉 KnowledgeBridge — a platform helping older generations preserve cultural heritage through workshops (Hackwave by GDG)<br><br>Recently interned at JK Enterprises, working on AWS autoscaling and security for infrastructure serving high-profile real estate clients.<br>📫 Reach me at byahattipreetam06@gmail.com · LinkedIn<br>
+# 🔥 About Me:
+Hey, I'm Preetam 👋<br>Third-year CS student (Shiv Nadar Institute of Eminence) building at the intersection of full-stack dev and cloud infrastructure (DevOps). I like shipping things end-to-end rather than just prototyping. From AWS-backed infra to AI-integrated web apps.<br>Currently building:<br><br>🎒 BackPacker, an all-in-one AI travel planning platform (Groq AI, Skyscanner, Supabase, OpenStreetMap/Leaflet)<br>🏠 60haus — a reels-based housing market discovery platform<br>🎮 Telem — a live telemetry dashboard for Forza Horizon 6<br>🌉 KnowledgeBridge — a platform helping older generations preserve cultural heritage through workshops (Hackwave by GDG)<br><br>Recently interned at JK Enterprises, working on AWS autoscaling and security for infrastructure serving high-profile real estate clients.<br>📫 Reach me at byahattipreetam06@gmail.com · LinkedIn<br>
 
 
 ## 🌐 Socials:
@@ -17,5 +17,3 @@ Hey, I'm Preetam 👋<br>Third-year CS student (Shiv Nadar Institute of Eminence
 
 ---
 [![](https://komarev.com/ghpvc/?username=Pbaba&icon=10&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
